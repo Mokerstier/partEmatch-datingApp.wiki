@@ -55,6 +55,9 @@ Free to sign up | .
 |Pro's: | 40miljon+ members, Free, matches based on algorithms | Real profiles, Foto and video | Personality test, reliable | Reliable, Survey, ability to boost your profile ($2) |
 |Con's: | Full functionality 30eu, or buy coins to enable chat | users can only react when they bought membership, monthly sub. 25eu, yearly sub 8,50eu p/m | loads of personal info, full membership 24,95 p/m | Monthly subscription for full membership
 
+### Conclusion Competitor analysis
+Most dating services make use of the ability to boost your profile by subscribing, adding extra features to paying members. Some are keeping track of activity and keeping their users clear by deleting inactive users. This makes it less possible to match with person that don't use the service anymore. It's common to ask the registering user to fill in a bunch of questions on pre hand this is rather annoying. I think for my app it's better to ask just for the critical aspects like age and festivals, to keep the registering / preferences section clear and simple.
+
 # 2. User specifications
 
 ### User search
