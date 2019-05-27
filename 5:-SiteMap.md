@@ -1,2 +1,2 @@
 ### Sitemap
-![Sitemap](https://drive.google.com/file/d/1tr3pOISiY-cKlHlheN82hQugp8ymeICC/view?usp=sharing)
+![Sitemap](https://github.com/Mokerstier/partEmatch-datingApp/blob/master/repo-assets/images-repo/Screenshot%202019-05-27%20at%2017.58.30.png?raw=true)
