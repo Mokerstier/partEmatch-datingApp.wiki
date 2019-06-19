@@ -100,10 +100,3 @@ Barry is a 25 years old single student, he really enjoys a good festival but his
 
 ### 4:When I'm searching for a relationship online, I want to notify other people I like them, so we can start a conversation.
 
-# 4. Design specification
-
-### Mood-board
-![Mood-board](https://github.com/Mokerstier/blokTechProject/blob/master/Moodboard/Moodboard-1%404x.png)
-
-### StyleGuide
-
