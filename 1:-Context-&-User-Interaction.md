@@ -3,8 +3,6 @@
 2. [User specifications](https://github.com/Mokerstier/blokTechProject/wiki/Week-1:-Context-&-User-Interaction#2-user-specifications)
 3. [Job stories](https://github.com/Mokerstier/blokTechProject/wiki/Week-1:-Context-&-User-Interaction#3-job-stories)
 4. [Design specification](https://github.com/Mokerstier/blokTechProject/wiki/Week-1:-Context-&-User-Interaction#4-design-specification)
-   - Mood-board
-   - Styleguide
 
 # 1. Competitor analysis
 ## Two online dating services in depth:
