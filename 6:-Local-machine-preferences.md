@@ -30,6 +30,14 @@ One dark pro helps me to distinct the difference in the various elements used in
 ![OneDark](https://github.com/Mokerstier/partEmatch-datingApp/blob/master/repo-assets/local-machine/Screenshot%202019-06-19%20at%2022.38.05.png?raw=true)
 _example of OneDarkPro_
 
+## Linters Pro's and cons
+| Linters: | JShint | Eslint | JSlint |
+| --- | --- | --- | --- |
+| Pro's:   | API for suspicious code, Supporting for allot of libraries | Configurable, custom rules allowed | Easy to pick up, Old and robust |
+| Con's:   | Enforcing vs relaxing | Steep learning curve | No configuration, not maintained |
+### Conclusion
+Despite the steep learning curve I choose for Eslint because I think its better to configure and a more relevant choice, because from these options its the best maintained and gives more room for personal preferences.
+
 ## Eslint for this project is configured like so:
 ### Eslint dependecies
 
@@ -68,5 +76,5 @@ _eslintrc.json_
     }
 
 There is also added a `.eslintignore` to **exclude** the `node_modules` directory
-
+#### Conclusion
 The reason I choose `Eslint` is because its highly configurative compared with other linter options. Its slightly harder to configure compared with Jshint but comes with better support and more people maintaining it. So its expectedly better maintained in the future giving it a more trusty life expectancy on the long run.
