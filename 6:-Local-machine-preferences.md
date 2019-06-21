@@ -11,6 +11,8 @@ For my terminal I choose to display:
 The reason i choose this patterns is because i like my new commands to start on a new line and i want to keep track in wich branch i'm currently working when committing to `GIT`
 ![Terminal](https://github.com/Mokerstier/partEmatch-datingApp/blob/master/repo-assets/local-machine/Screenshot%202019-06-19%20at%2022.39.43.png?raw=true)
 _Terminal customisation_
+### VSCODE
+The reason I use VSCODE is because it comes with allot of useful opensource extensions that are well maintained and when you put some effort in it's real easy to configure. VSCODE also allows me to use the terminal window without changing view as it is a part of the VSCODE interface. The ability to push commits within vscode can really boost your code productivity and workflow. For example you can easily configure color scheme's as shown [below](https://github.com/Mokerstier/partEmatch-datingApp/wiki/6%3A-Local-machine-preferences/_edit#one-dark-pro.). More extensions I use are explained and shown below 
 
 ### Gitlens
 
