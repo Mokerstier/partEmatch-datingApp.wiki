@@ -9,7 +9,7 @@ So the ejs-syntax can be used within plain html and vice versa.
 Between the `<%` u can even write plain javascript `%>`
 
 ### PUG (Jade)
-Pug has easy to learn syntax but relies on very specific use of indentation which makes it really hard to use. At least in my personal opinion. This would be a reason for me not to use this templating engine.
+Pug has easy to learn syntax but relies on very specific use of indentation which makes it really hard to use. At least in my personal opinion. This would be a reason for me not to use this templating engine. Also it requires less syntax as for example ejs and its rather difficult to see where javascript is happening and where plain html is being written.
 
 ### Handlebars
 Hadlebars looks allot like ejs
